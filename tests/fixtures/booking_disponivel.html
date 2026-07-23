@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!--
+Fixture reduzida a partir de uma página real do Booking.com (Hotel Toriba,
+capturada em 2026-07-22) — mantém só a estrutura que o parser depende:
+table#hprt-table, tr.js-rt-block-row com data-hotel-rounded-price, e as duas
+primeiras linhas do "Apartamento Externo" sem repetir o nome do quarto
+(rowspan), pra cobrir o caso de forward-fill do tipo_quarto.
+-->
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Hotel Toriba (fixture)</title></head>
+<body>
+<div class="review-score-badge">9,5</div>
+
+<table id="hprt-table" class="hprt-table hprt-table-long-language">
+  <tr class="hprt-table-header"><th>Tipo de quarto</th><th>Preço</th></tr>
+
+  <tr class="js-rt-block-row e2e-hprt-table-row hprt-table-cheapest-block hprt-table-last-row"
+      data-block-id="1_1_2_1_0" data-hotel-rounded-price="1858">
+    <th class="hprt-table-cell -first hprt-table-cell-roomtype droom_seperator canwrap" rowspan="2">
+      <div class="hprt-block">
+        <div class="hprt-roomtype-block hprt-roomtype-name">
+          <a class="hprt-roomtype-link" href="#RD1"><span class="hprt-roomtype-icon-link">Apartamento Externo</span></a>
+        </div>
+        <div class="hprt-roomtype-occupancy-info"><span>Acomoda: <span class="hprt-roomtype-occupancy-text">2 adultos</span></span></div>
+      </div>
+    </th>
+    <td class="hp-price-left-align hprt-table-cell hprt-table-cell-price droom_seperator">
+      R&#160;1.858 Preço<br>R&#160;1.858 Impostos e taxas incluídos
+    </td>
+    <td class="hprt-table-cell hprt-table-cell-conditions droom_seperator">
+      Café da manhã bom | incluído | Cancelamento grátis antes de 17 de agosto de 2026
+    </td>
+  </tr>
+
+  <!-- segunda opção de preço do MESMO tipo de quarto: o <th> de nome não se repete
+       no HTML por causa do rowspan="2" acima — o parser precisa reaproveitar o nome -->
+  <tr class="js-rt-block-row e2e-hprt-table-row hprt-table-last-row"
+      data-block-id="1_1_2_1_1" data-hotel-rounded-price="1956">
+    <td class="hp-price-left-align hprt-table-cell hprt-table-cell-price droom_seperator">
+      R&#160;1.956 Preço<br>R&#160;1.956 Impostos e taxas incluídos
+    </td>
+    <td class="hprt-table-cell hprt-table-cell-conditions droom_seperator">
+      Sem café da manhã | Pague na acomodação
+    </td>
+  </tr>
+
+  <tr class="js-rt-block-row e2e-hprt-table-row hprt-table-last-row"
+      data-block-id="2_1_2_1_0" data-hotel-rounded-price="3300">
+    <th class="hprt-table-cell -first hprt-table-cell-roomtype droom_seperator canwrap" rowspan="1">
+      <div class="hprt-block">
+        <div class="hprt-roomtype-block hprt-roomtype-name">
+          <a class="hprt-roomtype-link" href="#RD2"><span class="hprt-roomtype-icon-link">Chalé</span></a>
+        </div>
+      </div>
+    </th>
+    <td class="hp-price-left-align hprt-table-cell hprt-table-cell-price droom_seperator">
+      R&#160;3.300 Preço<br>R&#160;3.300 Impostos e taxas incluídos
+    </td>
+    <td class="hprt-table-cell hprt-table-cell-conditions droom_seperator">
+      Café da manhã bom | incluído
+    </td>
+  </tr>
+</table>
+</body>
+</html>

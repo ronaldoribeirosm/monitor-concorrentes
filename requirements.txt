@@ -1,0 +1,6 @@
+playwright>=1.61
+beautifulsoup4>=4.15
+streamlit>=1.60
+plotly>=6.9
+pandas>=3.0
+schedule>=1.2

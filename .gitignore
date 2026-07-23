@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# dados gerados em uso — regeneráveis, e o preço manual é sensível pra um repo público
+db/monitor.db
+dashboard/meu_hotel_precos.json
+logs/

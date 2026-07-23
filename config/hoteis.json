@@ -1,0 +1,79 @@
+{
+  "meu_hotel": {
+    "nome": "Boutique Hotel Quebra-Noz"
+  },
+  "concorrentes": [
+    {
+      "nome": "Casa Regaleira Hotel Boutique",
+      "booking_url": "https://www.booking.com/hotel/br/casa-regaleira.pt-br.html",
+      "trivago_url": null,
+      "airbnb_url": null
+    },
+    {
+      "nome": "Hotel Toriba",
+      "booking_url": "https://www.booking.com/hotel/br/toriba.pt-br.html",
+      "trivago_url": null,
+      "airbnb_url": null
+    },
+    {
+      "nome": "Hotel Vila Inglesa",
+      "booking_url": "https://www.booking.com/hotel/br/hotel-villa-inglesa.pt-br.html",
+      "trivago_url": null,
+      "airbnb_url": null
+    },
+    {
+      "nome": "Pousada Hortelã Village",
+      "booking_url": "https://www.booking.com/hotel/br/casa-bicho-preguica-campos-do-jordao.pt-br.html",
+      "trivago_url": null,
+      "airbnb_url": null
+    },
+    {
+      "nome": "Pousada Hortelã Bella Vista",
+      "booking_url": "https://www.booking.com/hotel/br/pousada-deja-vu.pt-br.html",
+      "trivago_url": null,
+      "airbnb_url": null
+    },
+    {
+      "nome": "Hotel Castelo Nacional Inn",
+      "booking_url": "https://www.booking.com/hotel/br/castelo-de-campos-do-jordapso.pt-br.html",
+      "trivago_url": null,
+      "airbnb_url": null
+    },
+    {
+      "nome": "Hotel Nacional Inn",
+      "booking_url": "https://www.booking.com/hotel/br/nacional-inn-campos-do-jordapso.pt-br.html",
+      "trivago_url": null,
+      "airbnb_url": null
+    },
+    {
+      "nome": "Hotel Ort",
+      "booking_url": "https://www.booking.com/hotel/br/berg-ort.pt-br.html",
+      "trivago_url": null,
+      "airbnb_url": null
+    },
+    {
+      "nome": "Hotel Serra da Estrela",
+      "booking_url": "https://www.booking.com/hotel/br/serra-da-estrela-campos-do-jordapso.pt-br.html",
+      "trivago_url": null,
+      "airbnb_url": null
+    },
+    {
+      "nome": "Dom Hotel",
+      "booking_url": "https://www.booking.com/hotel/br/dom-boutique.pt-br.html",
+      "trivago_url": null,
+      "airbnb_url": null
+    },
+    {
+      "nome": "Bendito Cacao Resort & Spa",
+      "booking_url": "https://www.booking.com/hotel/br/bendito-cacao-resort-spa.pt-br.html",
+      "trivago_url": null,
+      "airbnb_url": null
+    },
+    {
+      "nome": "Matsubara Hotel",
+      "booking_url": "https://www.booking.com/hotel/br/matsubara-hoteis-e-turismo-ltda.pt-br.html",
+      "trivago_url": null,
+      "airbnb_url": null
+    }
+  ]
+}
